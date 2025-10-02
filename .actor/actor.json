@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "Amenities-Python-Processor-Actor2",
+  "title": "Amenities Python Processor Actor2",
+  "description": "Scrape data from single page with provided URL.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "dockerfile": "../Dockerfile"
+}
